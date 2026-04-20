@@ -1,2 +1,2 @@
 # alu
-arithmetic-logic unit
+1º projeto de sistemas digitais
