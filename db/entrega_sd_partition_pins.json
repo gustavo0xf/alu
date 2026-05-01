@@ -1,0 +1,249 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "A_DA_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "A_DB_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "A_DC_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "A_DD_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "SAIDA_DA_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "SAIDA_DB_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "SAIDA_DC_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "SAIDA_DD_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "SAIDA_DE_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "SAIDA_DF_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "SAIDA_DG_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "SAIDA_UA_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "SAIDA_UB_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "SAIDA_UC_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "SAIDA_UD_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "SAIDA_UE_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "SAIDA_UF_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "SAIDA_UG_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "SAIDA_SINAL_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "B_DA_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "B_DB_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "B_DC_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "B_DD_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "B_DE_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "B_DF_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "B_UA_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "B_UB_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "B_UC_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "B_UD_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "B_UE_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "B_UF_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "B_UG_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "A_DE_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "A_DF_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "A_UA_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "A_UB_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "A_UC_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "A_UD_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "A_UE_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "A_UF_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "A_UG_BCD",
+					"strict" : false
+				},
+				{
+					"name" : "LED[5]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[4]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[3]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[2]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[1]",
+					"strict" : false
+				},
+				{
+					"name" : "LED[0]",
+					"strict" : false
+				},
+				{
+					"name" : "S[2]",
+					"strict" : false
+				},
+				{
+					"name" : "S[1]",
+					"strict" : false
+				},
+				{
+					"name" : "A[2]",
+					"strict" : false
+				},
+				{
+					"name" : "A[1]",
+					"strict" : false
+				},
+				{
+					"name" : "A[3]",
+					"strict" : false
+				},
+				{
+					"name" : "S[0]",
+					"strict" : false
+				},
+				{
+					"name" : "B[3]",
+					"strict" : false
+				},
+				{
+					"name" : "B[4]",
+					"strict" : false
+				},
+				{
+					"name" : "A[4]",
+					"strict" : false
+				},
+				{
+					"name" : "B[2]",
+					"strict" : false
+				},
+				{
+					"name" : "B[1]",
+					"strict" : false
+				},
+				{
+					"name" : "B[0]",
+					"strict" : false
+				},
+				{
+					"name" : "A[0]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}
